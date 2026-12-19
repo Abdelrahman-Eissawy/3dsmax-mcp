@@ -1,0 +1,11 @@
+-- 3ds Max MCP Bridge: starts the Claude bridge when 3ds Max opens.
+-- Written by the 3dsmax-mcp installer. Delete this file to remove the bridge.
+(
+	local bridgeFile = @"__BRIDGE_PY__"
+	if doesFileExist bridgeFile then
+	(
+		try ( python.ExecuteFile bridgeFile )
+		catch ( format "3ds Max MCP Bridge could not start: %\n" (getCurrentException()) )
+	)
+	else format "3ds Max MCP Bridge: % is missing. Run the installer again.\n" bridgeFile
+)

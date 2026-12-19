@@ -1,0 +1,6 @@
+[project]
+name = "max-mcp"
+version = "1.0.0"
+description = "MCP server that lets Claude run Python and MAXScript inside a running 3ds Max through the 3ds Max MCP Bridge"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]"]
